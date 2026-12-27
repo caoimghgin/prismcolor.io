@@ -28,7 +28,7 @@
     "@tabler/icons-react": "^3.6.0",
     "colorjs.io": "^0.5.2",
     "feather-icons-react": "^0.7.0",
-    "next": "^15.1.4",
+    "next": "^15.5.31",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "styled-components": "^6.1.13",
