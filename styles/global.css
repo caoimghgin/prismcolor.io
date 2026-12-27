@@ -1,5 +1,5 @@
 @layer components {
-
+    /* stylelint-disable-next-line selector-id-pattern -- Next.js sets the root ID. */
     #__next,
     html,
     body {
