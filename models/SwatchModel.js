@@ -10,7 +10,7 @@ export default class SwatchModel {
 
         this.color = this.normalizeColorToDestinationGamut(color, destinationSpace);
         this.value = { origin: color.to(color.space.id).toString(), destination: color.to(destinationSpace).toString(), hex: color.as("hex") }
-        this.weight = luminanceToWeight(color.lab.l)
+        this.weight = luminanceToWeight(color.lab_d65.l)
         this.index = weights.findIndex(item => item === this.weight);
         this.priority = (priority ? priority : 0)
         this.isKey = isKey;
